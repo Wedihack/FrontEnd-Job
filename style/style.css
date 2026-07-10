@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ 
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #123ba2;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 16px;
+}
+ 
+
+.body {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+ 
+.title h2 {
+    font-size: 28px;
+    margin-bottom: 24px;
+    color: #1a1a2e;
+}
+ 
+
+.label-1,
+#label-2,
+.label3,
+.label4,
+.label5 {
+    margin-bottom: 18px;
+}
+ 
+label {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+}
+ 
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+ 
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: #4b6bfb;
+}
+ 
+input[type="radio"] {
+    margin-right: 6px;
+    margin-left: 4px;
+}
+ 
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+ 
+
+.error-message {
+    display: none;
+    color: #e63946;
+    font-size: 13px;
+    margin-top: 4px;
+}
+ 
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #4b6bfb;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 2s ease;
+    transform: rotateX(360deg);
+}
+ 
+.submit-btn:hover {
+    background-color: #000000;
+    transition: 2s ease;
+    transform: rotateX(360deg);
+}
+ 
+/* MEDIA QUERIES
+ 
+/* Tablets (até 768px) */
+@media (max-width: 768px) {
+    .body {
+        max-width: 90%;
+        padding: 24px;
+    }
+ 
+    .title h2 {
+        font-size: 24px;
+    }
+}
+ 
+/* Telemóveis (até 480px) */
+@media (max-width: 480px) {
+    body {
+        padding: 20px 10px;
+    }
+ 
+    .body {
+        max-width: 100%;
+        padding: 18px;
+        border-radius: 8px;
+    }
+ 
+    .title h2 {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+ 
+    label {
+        font-size: 14px;
+    }
+ 
+    input[type="text"],
+    input[type="email"] {
+        font-size: 14px;
+        padding: 9px 10px;
+    }
+ 
+    .submit-btn {
+        font-size: 15px;
+        padding: 11px;
+    }
+ 
+    .error-message {
+        font-size: 12px;
+    }
+}
+ 

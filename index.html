@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    <div class="body">
+        <div class="title">
+            <h2>
+                Contact Us
+            </h2>
+        </div>
+
+    <p></p>
+
+    <form id="form">
+        <div class="label-1">
+            <label>
+                First Name
+            </label> <br>
+            <input type="text" name="label-1" id="label-first">
+            <span id="nameError" class="error-message">This field is required</span>
+        </div>
+    
+        <div id="label-2">   
+            <label>
+                Last name
+            </label> <br>
+                <input type="text" id="label-last">
+                <span id="name2Error" class="error-message">This field is required</span>
+        <p></p>
+        </div>
+
+        <!-- Email -->
+        <div class="label3">
+            <label>
+                Email Address
+            </label> <br>
+                <input type="email" name="email" id="email" placeholder="nome@gmail.com">
+                <span id="emailError" class="error-message">Please enter a valid email address</span>
+        <p></p>
+        </div>
+        
+        <!-- Query Type -->
+        <div class="label4">   
+            <label>
+                Query type
+            </label> <p></p>
+                <input type="radio" name="qtype" id="qtype">
+                    General Enquiry
+                <span id="generalrequestError" class="error-message">This field is required</span>    
+                <input type="radio" name="srequest" id="srequest">
+                    Support Request 
+                <span id="supportrequestError" class="error-message">This field is required</span>    
+        <p></p>
+        </div> 
+
+        <!-- Message -->
+        <div class="label5">
+            <label>
+                Message 
+            </label> <br>
+                <input type="text" name="Message" id="message">
+                <span id="messageError" class="error-message">This field is required</span>
+        </div>         
+        <p></p>
+         
+        <!-- Checkbox -->
+    <input type="checkbox" name="checkbox" id="checkbox">
+        I consent to being contacted by the team <br>
+        <span id="checkboxError" class="error-message">To submit this form, please consent to being contacted</span>
+    
+        <p></p>
+
+        <!-- Button -->
+    <button class="submit-btn">
+        Submit
+    </button>
+    </form>
+    </div>
+
+    <script src="/JS/main.js"> 
+    </script>
+</body>
+</html>
